@@ -1,0 +1,205 @@
+/* Scroll Behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navigation bar Styles */
+header {
+  background: black;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #00adb5;
+}
+
+/* Hero Section */
+.hero {
+  background: url('images/herobackground.jpg')
+    center/cover no-repeat;
+  color: white;
+  text-align: center;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.hero-text p {
+  font-size: 19.5px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.btn {
+  background: #00adb5;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.8s, transform 0.2s;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: gray;
+  transform: scale(1.05);
+}
+
+/* About Section */
+.about {
+  padding: 80px 10%;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.about p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* Service Photos Section */
+.photos {
+  padding: 80px 10%;
+  background: white;
+  text-align: center;
+}
+
+.photos h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.photo-grid img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.photo-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Team Section */ 
+#team ul {
+  margin-top: 20px;
+  list-style: none; 
+  padding: 0;
+}
+
+#team li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Footer */
+footer {
+  background: #1e1e1e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+   .navbar {
+     padding: 10px 16px;
+   }
+
+   .logo {
+     flex-basis: 100%;
+     text-align: left;
+     margin-bottom: 6px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: transparent;
+    position: static;
+    padding: 10px 16px;
+    width: 100%;
+    align-items: flex-start;
+   }
+
+   .nav-links li a {
+     padding: 8px 12px;
+     font-size: 0.95rem;
+   }
+   .hero-text h1 {
+   font-size: 2rem;
+   }
+
+   .about p {
+     font-size: 1rem;
+  }
+}
